@@ -53,7 +53,7 @@ Its immutable upstream pin is:
 
 `pinned.md` records the human-readable pin. The build also requires the exact
 release tag, asset name, and SHA-256 produced by
-`openclaw-deterministic-latest`; the Containerfile intentionally has no
+`MUSEUM-openclaw-deterministic-latest`; the Containerfile intentionally has no
 fallback. NOTE is installed as a separate pinned release.
 
 Example:

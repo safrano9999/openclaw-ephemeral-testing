@@ -31,7 +31,7 @@ on:
         default: true
         type: boolean
       deterministic_release_tag:
-        description: Immutable release tag from safrano9999/openclaw-deterministic-latest
+        description: Immutable release tag from safrano9999/MUSEUM-openclaw-deterministic-latest
         required: true
         type: string
       deterministic_asset:
@@ -56,7 +56,7 @@ env:
   OPENCLAW_VERSION: 2026.7.2-beta.5
   OPENCLAW_SOURCE_COMMIT: ee929dbb857c717a60f3b2b502db5a6dd31b5c11
   OPENCLAW_BASE_IMAGE: docker.io/openclaw/openclaw:2026.7.2-beta.5-slim@sha256:86e0a480a37d879311c9723ad2487cca9eb6c1925fa4732dec3f505b4728eee9
-  DETERMINISTIC_REPOSITORY: safrano9999/openclaw-deterministic-latest
+  DETERMINISTIC_REPOSITORY: safrano9999/MUSEUM-openclaw-deterministic-latest
 
 jobs:
   test-build-publish:
